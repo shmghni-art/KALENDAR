@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="vault_blobs" />
+        <exclude domain="database" path="private_vault.db" />
+        <exclude domain="sharedpref" path="kalendar_p_security_config.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="vault_blobs" />
+        <exclude domain="database" path="private_vault.db" />
+        <exclude domain="sharedpref" path="kalendar_p_security_config.xml" />
+    </device-transfer>
+</data-extraction-rules>

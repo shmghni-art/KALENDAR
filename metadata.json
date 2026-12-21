@@ -1,0 +1,6 @@
+{
+  "name": "KALENDAR P",
+  "description": "Aplikasi Kalendar P dengan ruang storan peribadi tersulit AES-256-GCM dan projek penuh Native Android Kotlin untuk Android Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

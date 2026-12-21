@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft drop shadow under calendar card (kept strictly inside 66dp safe zone) -->
+    <path
+        android:fillColor="#30091322"
+        android:pathData="M37,36H71A7,7 0 0 1 78,43V72L68,82H37A7,7 0 0 1 30,75V43A7,7 0 0 1 37,36Z" />
+
+    <!-- Crisp white calendar sheet with bottom-right page fold -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,45H78V69L68,79H37A7,7 0 0 1 30,72Z" />
+
+    <!-- Tactile folded bottom-right corner -->
+    <path
+        android:fillColor="#D5DFEB"
+        android:pathData="M68,79V72A3,3 0 0 1 71,69H78Z" />
+
+    <!-- Coral-red calendar header band -->
+    <path
+        android:fillColor="#DC4C46"
+        android:pathData="M37,33H71A7,7 0 0 1 78,40V45H30V40A7,7 0 0 1 37,33Z" />
+
+    <!-- Subtle header bottom separator -->
+    <path
+        android:fillColor="#C03934"
+        android:pathData="M30,44H78V45.4H30Z" />
+
+    <!-- Binding ring punch holes -->
+    <path
+        android:fillColor="#8C231E"
+        android:pathData="M42.5,35A2.4,2.4 0 1 0 42.5,39.8A2.4,2.4 0 1 0 42.5,35Z" />
+    <path
+        android:fillColor="#8C231E"
+        android:pathData="M65.5,35A2.4,2.4 0 1 0 65.5,39.8A2.4,2.4 0 1 0 65.5,35Z" />
+
+    <!-- Clean white top calendar binding rings -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M42.5,27.5A1.9,1.9 0 0 1 44.4,29.4V36.4A1.9,1.9 0 0 1 40.6,36.4V29.4A1.9,1.9 0 0 1 42.5,27.5Z" />
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M65.5,27.5A1.9,1.9 0 0 1 67.4,29.4V36.4A1.9,1.9 0 0 1 63.6,36.4V29.4A1.9,1.9 0 0 1 65.5,27.5Z" />
+
+    <!-- 3x2 minimalist calendar date grid (Row 1) -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M38.5,51H42.5A2,2 0 0 1 44.5,53V56A2,2 0 0 1 42.5,58H38.5A2,2 0 0 1 36.5,56V53A2,2 0 0 1 38.5,51Z" />
+    <!-- Highlighted active day tile -->
+    <path
+        android:fillColor="#DC4C46"
+        android:pathData="M52,51H56A2,2 0 0 1 58,53V56A2,2 0 0 1 56,58H52A2,2 0 0 1 50,56V53A2,2 0 0 1 52,51Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M65.5,51H69.5A2,2 0 0 1 71.5,53V56A2,2 0 0 1 69.5,58H65.5A2,2 0 0 1 63.5,56V53A2,2 0 0 1 65.5,51Z" />
+
+    <!-- 3x2 minimalist calendar date grid (Row 2) -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M38.5,62H42.5A2,2 0 0 1 44.5,64V67A2,2 0 0 1 42.5,69H38.5A2,2 0 0 1 36.5,67V64A2,2 0 0 1 38.5,62Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M52,62H56A2,2 0 0 1 58,64V67A2,2 0 0 1 56,69H52A2,2 0 0 1 50,67V64A2,2 0 0 1 52,62Z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M65.5,62H69.5A2,2 0 0 1 71.5,64V66.5A2,2 0 0 1 69.5,68.5H65.5A2,2 0 0 1 63.5,66.5V64A2,2 0 0 1 65.5,62Z" />
+</vector>

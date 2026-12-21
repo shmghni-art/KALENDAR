@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Material You Android 13+ monochrome calendar icon -->
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M42.5,28A2,2 0 0 1 44.5,30V34H63.5V30A2,2 0 0 1 67.5,30V34H71A7,7 0 0 1 78,41V72A7,7 0 0 1 71,79H37A7,7 0 0 1 30,72V41A7,7 0 0 1 37,34H40.5V30A2,2 0 0 1 42.5,28ZM35,46V72A2,2 0 0 0 37,74H71A2,2 0 0 0 73,72V46H35Z" />
+    <!-- Monochrome date squares -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M40,51H44A1.5,1.5 0 0 1 45.5,52.5V56.5A1.5,1.5 0 0 1 44,58H40A1.5,1.5 0 0 1 38.5,56.5V52.5A1.5,1.5 0 0 1 40,51ZM52,51H56A1.5,1.5 0 0 1 57.5,52.5V56.5A1.5,1.5 0 0 1 56,58H52A1.5,1.5 0 0 1 50.5,56.5V52.5A1.5,1.5 0 0 1 52,51ZM64,51H68A1.5,1.5 0 0 1 69.5,52.5V56.5A1.5,1.5 0 0 1 68,58H64A1.5,1.5 0 0 1 62.5,56.5V52.5A1.5,1.5 0 0 1 64,51ZM40,62H44A1.5,1.5 0 0 1 45.5,63.5V67.5A1.5,1.5 0 0 1 44,69H40A1.5,1.5 0 0 1 38.5,67.5V63.5A1.5,1.5 0 0 1 40,62ZM52,62H56A1.5,1.5 0 0 1 57.5,63.5V67.5A1.5,1.5 0 0 1 56,69H52A1.5,1.5 0 0 1 50.5,67.5V63.5A1.5,1.5 0 0 1 52,62Z" />
+</vector>
